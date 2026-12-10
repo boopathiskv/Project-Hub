@@ -55,7 +55,17 @@ const projects = [
     github: 'https://github.com/boopathiskv/countdown-dashboard',
     featured: true,
     gradient: 'linear-gradient(135deg,#7c5cff,#00d4ff)',
-  }
+  },
+   {
+  title: 'Passcode Generator 2.0',
+  description: 'Modern, enterprise-style offline passcode generator built with pure HTML5, CSS3 & Vanilla JavaScript (ES6+). Features 8 deterministic passcode variations, customizable character sets, permutation keys, adjustable passcode lengths, one-click clipboard copying, responsive UI, professional About modal, input validation, and strict SHA-256 hash-based Content Security Policy (CSP). Zero frameworks, zero dependencies, no cookies, no localStorage, and no external network requests. Fully client-side and works offline by opening index.html.',
+  category: 'Tools',
+  tech: ['HTML', 'CSS', 'JavaScript'],
+  live: 'https://boopathiskv.github.io/Passcode-Generator/',
+  github: 'https://github.com/boopathiskv/Passcode-Generator',
+  featured: true,
+  gradient: 'linear-gradient(135deg,#1e3a8a,#06b6d4)',
+},
   /* {
     title: 'YouTube Downloader CLI',
     description: 'About simple Python command-line application to download YouTube videos in MP4 (480p, 720p, 1080p) or extract high-quality MP3 audio using yt-dlp and FFmpeg.',
