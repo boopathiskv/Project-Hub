@@ -6,7 +6,7 @@
 
 /* ----------- 1. Project Data ----------- */
 const projects = [
-    {
+  {
     title: 'Project Hub',
     description: 'About🚀 Project Hub — A premium single-page dashboard for showcasing all my hosted static websites. Built with only HTML5, CSS3 & Vanilla JS (ES2024+). Zero frameworks, zero dependencies. Features glassmorphism, dark/light mode, live search, animated counters, enterprise workflow card, reveal animations & full WCAG accessibility.',
     category: 'UI',
@@ -26,6 +26,28 @@ const projects = [
     featured: true,
     gradient: 'linear-gradient(135deg,#7c5cff,#00d4ff)',
   },
+       {
+    title: 'Password Manager',
+    description: 'Password Manager is a 100% offline, static single-page password manager built with pure HTML5, CSS3, and vanilla JavaScript. Features multi-layer encryption (AES-GCM 256 + PBKDF2 600k + XOR + Base64), per-record 6-digit PIN protection, enterprise dashboard UI, CRUD, search, categories, import/export — zero dependencies, zero CDN, runs from a Usb static',
+    category: 'Tools',
+    tech: ['HTML', 'CSS', 'JavaScript'],
+    live: 'https://boopathiskv.github.io/PasswordManager/',
+    github: 'https://github.com/boopathiskv/PasswordManager',
+    featured: true,
+    gradient: 'linear-gradient(135deg,#7c5cff,#00d4ff)',
+  },
+    {
+  title: 'Passcode Generator 2.0',
+  description: 'Modern, enterprise-style offline passcode generator built with pure HTML5, CSS3 & Vanilla JavaScript (ES6+). Features 8 deterministic passcode variations, customizable character sets, permutation keys, adjustable passcode lengths, one-click clipboard copying, responsive UI, professional About modal, input validation, and strict SHA-256 hash-based Content Security Policy (CSP). Zero frameworks, zero dependencies, no cookies, no localStorage, and no external network requests. Fully client-side and works offline by opening index.html.',
+  category: 'Tools',
+  tech: ['HTML', 'CSS', 'JavaScript'],
+  live: 'https://boopathiskv.github.io/Passcode-Generator/',
+  github: 'https://github.com/boopathiskv/Passcode-Generator',
+  featured: true,
+  gradient: 'linear-gradient(135deg,#1e3a8a,#06b6d4)',
+},
+    
+  
     {
     title: 'Daily Work Follow-Up Tracker',
     description: '🗂️ Daily Work Follow-Up Tracker — a secure, offline, single-page task manager built with pure HTML5, CSS3 & vanilla JS. Features auto Task IDs from Start Date, JSON Import/Export, search, filters, sort, summary dashboard, overdue detection, popup-based UX, strict CSP, and zero external dependencies. Fully responsive.',
@@ -36,18 +58,9 @@ const projects = [
     featured: true,
     gradient: 'linear-gradient(135deg,#7c5cff,#00d4ff)',
   },
-    {
-    title: 'Password Manager',
-    description: 'Password Manager is a 100% offline, static single-page password manager built with pure HTML5, CSS3, and vanilla JavaScript. Features multi-layer encryption (AES-GCM 256 + PBKDF2 600k + XOR + Base64), per-record 6-digit PIN protection, enterprise dashboard UI, CRUD, search, categories, import/export — zero dependencies, zero CDN, runs from a Usb static',
-    category: 'Tools',
-    tech: ['HTML', 'CSS', 'JavaScript'],
-    live: 'https://boopathiskv.github.io/PasswordManager/',
-    github: 'https://github.com/boopathiskv/PasswordManager',
-    featured: true,
-    gradient: 'linear-gradient(135deg,#7c5cff,#00d4ff)',
-  },
+
    {
-    title: 'Last Working Day Enterprise Countdown Portal',
+    title: 'Day Countdown Portal',
     description: 'Enterprise-grade single-page countdown dashboard to track multiple last working days (or any deadlines). Built with vanilla HTML5, CSS3 & JavaScript — no frameworks, no storage, no external calls. Supports future (countdown) & past (elapsed) dates, JSON import/export, strict CSP, and full accessibility. Runs by opening index.html.',
     category: 'Tools',
     tech: ['HTML', 'CSS', 'JavaScript'],
@@ -56,16 +69,7 @@ const projects = [
     featured: true,
     gradient: 'linear-gradient(135deg,#7c5cff,#00d4ff)',
   },
-   {
-  title: 'Passcode Generator 2.0',
-  description: 'Modern, enterprise-style offline passcode generator built with pure HTML5, CSS3 & Vanilla JavaScript (ES6+). Features 8 deterministic passcode variations, customizable character sets, permutation keys, adjustable passcode lengths, one-click clipboard copying, responsive UI, professional About modal, input validation, and strict SHA-256 hash-based Content Security Policy (CSP). Zero frameworks, zero dependencies, no cookies, no localStorage, and no external network requests. Fully client-side and works offline by opening index.html.',
-  category: 'Tools',
-  tech: ['HTML', 'CSS', 'JavaScript'],
-  live: 'https://boopathiskv.github.io/Passcode-Generator/',
-  github: 'https://github.com/boopathiskv/Passcode-Generator',
-  featured: true,
-  gradient: 'linear-gradient(135deg,#1e3a8a,#06b6d4)',
-},
+  
   /* {
     title: 'YouTube Downloader CLI',
     description: 'About simple Python command-line application to download YouTube videos in MP4 (480p, 720p, 1080p) or extract high-quality MP3 audio using yt-dlp and FFmpeg.',
