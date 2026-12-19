@@ -21,7 +21,7 @@ const projects = [
     description: 'A static web app helping people recover lost items like luggage, wallets, or keys. Users enter contact details to generate a unique QR code to print and attach to belongings. If an item goes missing, finders simply scan the QR code to instantly view owner details and get in touch. Built fast and secure using HTML, CSS, and JavaScript.',
     category: 'Tools',
     tech: ['HTML', 'CSS', 'JavaScript'],
-    live: 'https://emergencycontactsdetails.github.io/ECQC/',
+    live: 'https://boopathiskv.github.io/ECQC',
     github: 'https://github.com/emergencycontactsdetails/ECQC',
     featured: true,
     gradient: 'linear-gradient(135deg,#7c5cff,#00d4ff)',
